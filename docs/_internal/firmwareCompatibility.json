@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-12T00:06:19.578Z",
+  "generatedAt": "2026-12-10T13:12:26.227Z",
   "error": null,
   "firmware": {
-    "version": "23.5.0",
+    "version": "23.6.0",
     "sourceUrl": "https://yls8.mtheall.com/ninupdates/reports.php"
   },
   "atmosphere": {
